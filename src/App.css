@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #444;
+  padding: 10px;
+  text-align: center;
+}
+
+.navbar button {
+  margin: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  height: 80vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 25%;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* Content Area */
+.content {
+  width: 75%;
+  padding: 20px;
+  text-align: center;
+  overflow-y: auto;
+}

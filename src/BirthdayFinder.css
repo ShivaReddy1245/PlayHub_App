@@ -1,0 +1,104 @@
+bithday css
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Main Page Layout */
+.birthday-page {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 15px;
+  margin-left: 20px;
+}
+
+.title h1 {
+  color: rgb(245, 124, 2);
+  font-size: 2.5rem;
+}
+
+.title img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* Rectangle Box */
+.rect-box {
+  width: 90%;
+  max-width: 500px;
+  padding: 20px;
+  background: linear-gradient(135deg, #fff1f0, #ffe4e1);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  margin: 20px auto;
+  text-align: center;
+}
+
+.rect-box p,
+.rect-box li {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.rect-box ol li {
+  margin-bottom: 8px;
+}
+
+.rect-box input {
+  width: 80%;
+  padding: 8px;
+  font-size: 15px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 2px solid #f57c02;
+}
+
+/* Buttons */
+.rect-box button {
+  margin-top: 15px;
+  padding: 8px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* Submit Button */
+.submit-btn {
+  background-color: #f57c02;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #e56c00;
+}
+
+/* Reset Button */
+.reset-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.reset-btn:hover {
+  background-color: #45a049;
+}
+
+/* Birthday Display */
+#birthdayDisplay {
+  font-size: 20px;
+  font-weight: bold;
+  color: #d62828;
+  margin-top: 10px;
+}
