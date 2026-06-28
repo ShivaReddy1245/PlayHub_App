@@ -20,6 +20,7 @@ function GuessMaster() {
     setGameOver(false);
     setGuess("");
     setMessage("");
+    setMessageColor("white");
     setResult("");
   };
 
@@ -35,7 +36,7 @@ function GuessMaster() {
     }
 
     if (value < 1 || value > 20) {
-      setMessage("Enter between 1 and 20!");
+      setMessage("Enter a number between 1 and 20!");
       setMessageColor("red");
       return;
     }
@@ -48,10 +49,10 @@ function GuessMaster() {
       setMessageColor("orange");
     } else if (value < secret) {
       setMessage("Your number is LESS than my number!");
-      setMessageColor("blue");
+      setMessageColor("deepskyblue");
     } else {
       setMessage("🎉 Correct!");
-      setMessageColor("green");
+      setMessageColor("limegreen");
 
       let score = 1000 - (newRounds - 1) * 100;
       if (score < 0) score = 0;
@@ -62,38 +63,42 @@ function GuessMaster() {
 
     setGuess("");
   };
-  
+
   return (
     <div
       className="guess-page"
       style={{
-        //backgroundImage: "url('/guessmaster.jpg')",   // image must be in public folder
-        backgroundImage: "url('/guessmaster.jpg')",
+        backgroundImage: `url(${process.env.PUBLIC_URL}/guessmaster.jpg)`,
         backgroundSize: "cover",
         backgroundPosition: "center",
-        minHeight: "80vh",
+        backgroundRepeat: "no-repeat",
+        minHeight: "100vh",
         display: "flex",
         justifyContent: "center",
-        alignItems: "center"
+        alignItems: "center",
       }}
     >
       <div className="box">
         <h2>🎯 GuessMaster</h2>
-        <p>Guess number between 1 to 20</p>
+
+        <p>Guess a number between 1 and 20</p>
 
         <input
           type="number"
+          placeholder="Enter your guess"
           value={guess}
           onChange={(e) => setGuess(e.target.value)}
         />
 
-        <br /><br />
+        <br />
+        <br />
 
         <button onClick={checkGuess}>Submit</button>
 
         {gameOver && (
           <>
-            <br /><br />
+            <br />
+            <br />
             <button className="playAgain" onClick={startGame}>
               Play Again
             </button>
@@ -101,6 +106,7 @@ function GuessMaster() {
         )}
 
         <p style={{ color: messageColor }}>{message}</p>
+
         <p>{result}</p>
       </div>
     </div>

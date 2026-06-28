@@ -15,15 +15,16 @@ function Target45() {
     "three.png",
     "four.png",
     "five.png",
-    "six.png"
+    "six.png",
   ];
 
   const rollDice = () => {
     if (gameOver) return;
 
-    // USER ROLL
+    // User Roll
     const userRoll = Math.floor(Math.random() * 6);
     const newUserScore = userScore + (userRoll + 1);
+
     setUserDice(diceImages[userRoll]);
     setUserScore(newUserScore);
 
@@ -33,9 +34,10 @@ function Target45() {
       return;
     }
 
-    // COMPUTER ROLL
+    // Computer Roll
     const computerRoll = Math.floor(Math.random() * 6);
     const newComputerScore = computerScore + (computerRoll + 1);
+
     setComputerDice(diceImages[computerRoll]);
     setComputerScore(newComputerScore);
 
@@ -59,26 +61,30 @@ function Target45() {
       <h2 className="title">🎯 Target 45</h2>
 
       <div className="players">
-        {/* USER */}
+        {/* User */}
         <div className="player-box">
           <h3>User</h3>
+
           <img
-            src={`/${userDice}`}
-            alt="user dice"
+            src={`${process.env.PUBLIC_URL}/${userDice}`}
+            alt="User Dice"
             className="dice"
             onClick={rollDice}
           />
+
           <p className="score">Score: {userScore}</p>
         </div>
 
-        {/* COMPUTER */}
+        {/* Computer */}
         <div className="player-box">
           <h3>Computer</h3>
+
           <img
-            src={`/${computerDice}`}
-            alt="computer dice"
+            src={`${process.env.PUBLIC_URL}/${computerDice}`}
+            alt="Computer Dice"
             className="dice"
           />
+
           <p className="score">Score: {computerScore}</p>
         </div>
       </div>
