@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/PlayHub_App/static/css/main.b5fd88b3.css",
+    "main.js": "/PlayHub_App/static/js/main.8f49254e.js",
+    "index.html": "/PlayHub_App/index.html",
+    "main.b5fd88b3.css.map": "/PlayHub_App/static/css/main.b5fd88b3.css.map",
+    "main.8f49254e.js.map": "/PlayHub_App/static/js/main.8f49254e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b5fd88b3.css",
+    "static/js/main.8f49254e.js"
+  ]
+}
